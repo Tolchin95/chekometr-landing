@@ -102,3 +102,22 @@ footer{padding:0 0 2rem}
   main{padding-top:7rem}
   .cta-inline{flex-direction:column;align-items:flex-start}
 }
+
+/* V2 site palette; article content, URLs and calculator behavior stay intact. */
+:root{--ink:#f5f5f7;--muted:#b6b6be;--night:#000;--line:#2c2c30;--cyan:#82b0ff;--violet:#82b0ff;--lime:#53d79c;--danger:#ff8585}
+body{background:#000;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.nav{background:rgba(0,0,0,.96);box-shadow:none;border-color:var(--line);border-radius:16px}
+.brand-mark{box-shadow:none}
+.nav-cta{min-height:44px;background:#f5f5f7;color:#0a0a0c}
+.nav-cta::after,.related-links a::after{content:none}
+.nav-cta:hover{transform:none;box-shadow:none;background:#dcdce2}
+.kicker{font-size:.875rem;letter-spacing:.025em}
+.meta{color:var(--muted);font-size:.875rem}
+.dek,.prose,.prose p,.compare td,.glossary-item dd,.callout p{color:#b6b6be}
+.callout{background:#141416;border-color:var(--line)}
+.cta-inline{background:#141416;border-color:var(--line)}
+.cta-inline a{background:#2f6ae0;color:#fff;min-height:48px;white-space:normal;height:auto;padding-block:12px}
+.footer-inner{color:var(--muted);font-size:.875rem}
+.footer-links a{display:inline-block;padding-block:8px}
+:focus-visible{outline:3px solid #82b0ff;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
