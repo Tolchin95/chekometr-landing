@@ -62,12 +62,17 @@
   .tool-breakdown-row .figs{white-space:normal;overflow-wrap:anywhere}
 }
 
-/* V2 controls and readable mobile inputs; calculation logic is unchanged. */
-.tool{background:#0a0a0c}
-.tool-calc{background:#2f6ae0;color:#fff}
-.tool-row input,.tool-row select,.tool-period select{font-size:1rem}
-.tool-row input::placeholder{color:#9999a3}
-.tool-result-figure b.up,.tool-stat-value.up,.tool-breakdown-row .figs b.up{color:#ffb15b}
+/* Paper controls and readable mobile inputs; calculation logic is unchanged. */
+.tool{background:#fff;border-radius:4px}
+.tool-calc{background:#121212;color:#fff}
+.tool-add[aria-pressed="true"]{background:#121212;color:#fff}
+.tool-row input,.tool-row select,.tool-period select{font-size:1rem;background:#fff;color-scheme:light}
+.tool-row input::placeholder{color:#68685f}
+.tool-row input:focus-visible,.tool-row select:focus-visible,.tool-period select:focus-visible,.tool-add:focus-visible,.tool-calc:focus-visible,.tool-clear:focus-visible,.tool-share:focus-visible{outline-color:#3475cd}
+.tool-result-figure b.up,.tool-stat-value.up,.tool-breakdown-row .figs b.up{color:#a3371d}
 .tool-breakdown,.tool-breakdown-row .name{min-width:0;overflow-wrap:anywhere}
+.tool-breakdown-row,.tool-stat{background:#f3f3ef;border-radius:4px}
 .tool-example,.tool-stat-label,.tool-stat-note,.tool-source{font-size:.875rem}
 .tool-row td[data-label]::before{font-size:.8125rem}
+.tool-share{background:#fff;border-color:var(--line)}
+.tool-share:hover{background:#edede5}
