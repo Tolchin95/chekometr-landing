@@ -127,25 +127,51 @@
             <h3>Начните с чека</h3>
             <p>Бумажного или электронного. Чекометр распознает названия товаров, количество и цены.</p>
             <fieldset class="source-choice"><legend>Как добавить чек</legend>
-              <label><input type="radio" name="receipt-source" value="photo" checked>Фото чека</label>
-              <label><input type="radio" name="receipt-source" value="email">Из почты</label>
+              <label><input type="radio" name="receipt-source" value="photo" aria-controls="photo-scene" checked>Фото чека</label>
+              <label><input type="radio" name="receipt-source" value="email" aria-controls="email-scene">Из почты</label>
             </fieldset>
-            <p class="source-hint photo-hint">Сфотографируйте чек в приложении или выберите снимок из галереи.</p>
-            <p class="source-hint email-hint">Перешлите письмо с чеком на личный адрес из профиля Чекометра. Чек появится в очереди на проверку.</p>
+            <div class="source-hints">
+              <p class="source-hint photo-hint">Сфотографируйте чек в приложении или выберите снимок из галереи.</p>
+              <p class="source-hint email-hint">Перешлите письмо с чеком на личный адрес из профиля Чекометра. Чек появится в очереди на проверку.</p>
+            </div>
             <button type="button" class="button button-primary js-only" data-next="1" hidden>Посмотреть позиции</button>
           </div>
-          <div class="receipt-wrap">
-            <div class="paper" aria-label="Чек «Вкусно — и точка»: 6 позиций на 1118 рублей">
-              <p class="paper-title">ВКУСНО — И ТОЧКА</p>
-              <p class="paper-meta">6 сентября 2026<br>Кассовый чек · приход</p>
-              <div class="paper-row"><span>Наггетсы, 9 шт.</span><strong>150,00</strong></div>
-              <div class="paper-row"><span>Соус 1000 островов<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
-              <div class="paper-row"><span>Картофель фри<small>Средняя порция · 1 шт.</small></span><strong>113,00</strong></div>
-              <div class="paper-row"><span>Соус кисло-сладкий<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
-              <div class="paper-row"><span>Биг Чикен бургер<small>Кунжут · 1 шт.</small></span><strong>392,00</strong></div>
-              <div class="paper-row"><span>Гранд Томатный Релиш<small>1 шт. × 355,00</small></span><strong>355,00</strong></div>
-              <div class="paper-row paper-total"><span>ИТОГО</span><strong>1 118,00 ₽</strong></div>
-            </div>
+          <div class="receipt-scenes">
+            <figure class="receipt-scene camera-scene" id="photo-scene" role="img" aria-label="Чек в видоискателе телефона. В рамке весь чек «Вкусно — и точка» от 6 сентября: шесть позиций, итого 1 118 рублей. Внизу — затвор камеры и выбор снимка из галереи.">
+              <div class="capture-phone" aria-hidden="true">
+                <div class="camera-top"><svg viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></svg><span>Фото чека</span><svg viewBox="0 0 24 24"><path d="m13 2-8 12h6l-1 8 9-13h-7z"/></svg></div>
+                <div class="camera-view">
+                  <span class="camera-instruction">Весь чек должен попасть в кадр</span>
+                  <div class="camera-document">
+                    <div class="paper camera-paper">
+                      <p class="paper-title">ВКУСНО — И ТОЧКА</p>
+                      <p class="paper-meta">6 сентября 2026<br>Кассовый чек · приход</p>
+                      <div class="paper-row"><span>Наггетсы, 9 шт.</span><strong>150,00</strong></div>
+                      <div class="paper-row"><span>Соус 1000 островов<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
+                      <div class="paper-row"><span>Картофель фри<small>Средняя порция · 1 шт.</small></span><strong>113,00</strong></div>
+                      <div class="paper-row"><span>Соус кисло-сладкий<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
+                      <div class="paper-row"><span>Биг Чикен бургер<small>Кунжут · 1 шт.</small></span><strong>392,00</strong></div>
+                      <div class="paper-row"><span>Гранд Томатный Релиш<small>1 шт. × 355,00</small></span><strong>355,00</strong></div>
+                      <div class="paper-row paper-total"><span>ИТОГО</span><strong>1 118,00 ₽</strong></div>
+                    </div>
+                  </div>
+                  <div class="camera-frame"><i></i><i></i><i></i><i></i></div>
+                  <span class="camera-zoom">1×</span>
+                </div>
+                <div class="camera-controls"><span class="camera-gallery"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 6-6 5 5 3-3 4 4"/></svg></span><span class="camera-shutter"></span><span class="camera-controls-spacer"></span></div>
+                <span class="phone-home-indicator"></span>
+              </div>
+            </figure>
+            <figure class="receipt-scene email-scene" id="email-scene" role="img" aria-label="Пересылка письма с электронным чеком на 1 118 рублей на личный адрес Чекометра. Адрес берётся из профиля приложения. После распознавания чек поступает на проверку.">
+              <div class="email-composer" aria-hidden="true">
+                <div class="email-toolbar"><span>Переслать письмо</span><span class="email-send"><svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></span></div>
+                <div class="email-recipient"><span>Кому</span><div><span class="email-address"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>Личный адрес Чекометра</span><small>Из вашего профиля в приложении</small></div></div>
+                <div class="email-subject"><span>Тема</span><strong>Чек на 1 118 ₽</strong></div>
+                <div class="forwarded-message"><p class="forwarded-label">Пересылаемое письмо</p><div class="email-receipt"><svg class="email-receipt-icon" viewBox="0 0 24 24"><path d="M5 3v18l3-2 4 2 4-2 3 2V3l-3 2-4-2-4 2zM9 9h6m-6 4h6"/></svg><p class="email-merchant">Вкусно — и точка</p><p class="email-receipt-meta">6 сентября 2026 · 6 позиций</p><div class="email-receipt-row"><span>Наггетсы, 9 шт.</span><span>150 ₽</span></div><div class="email-receipt-row"><span>Соус 1000 островов</span><span>54 ₽</span></div><div class="email-receipt-row"><span>Картофель фри</span><span>113 ₽</span></div><p class="email-more-items">И ещё 3 позиции</p><div class="email-receipt-total"><span>Итого</span><strong>1 118 ₽</strong></div></div></div>
+              </div>
+              <div class="email-route" aria-hidden="true"><span></span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></div>
+              <div class="email-destination" aria-hidden="true"><img src="assets/chekometr-app-icon.png" width="42" height="42" alt="" loading="lazy" decoding="async"><div><strong>Чекометр</strong><span>Чек на проверке</span></div><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></div>
+            </figure>
           </div>
         </div>
         <div class="demo-panel" id="demo-items">
