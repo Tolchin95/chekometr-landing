@@ -83,32 +83,33 @@
   <main id="content">
     <section class="shell hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow">Чекометр для iPhone</p>
         <h1 id="hero-title">Ваша<br>инфляция.<span>По вашим чекам.</span></h1>
         <p class="hero-lead">Добавляйте чеки по фото или из почты. Записывайте траты голосом и вручную. Следите за ценами своих привычных покупок.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>Скачать в App Store</a>
-          <a class="button button-quiet" href="#method" aria-label="Посмотреть пример: как работает Чекометр">Пример <span aria-hidden="true">↗</span></a>
+          <button class="button button-soon" type="button" disabled aria-label="RuStore для Android — скоро"><img src="assets/rustore-icon.svg" alt="" width="26" height="26"><span>RuStore<small>Скоро</small></span></button>
         </div>
-        <div class="hero-availability"><span class="platform-status">Android — скоро</span><a href="#pricing">Бесплатно и по подписке</a></div>
+        <div class="hero-availability"><a href="#pricing">Бесплатно и по подписке</a></div>
       </div>
       <figure class="hero-visual">
         <div class="hero-composition">
           <div class="paper hero-receipt" aria-hidden="true">
-            <p class="paper-title">МАГАЗИН У ДОМА</p>
-            <p class="paper-meta">КАССОВЫЙ ЧЕК · ПРИХОД<br>18.09.2026 · ПРИМЕР</p>
-            <div class="paper-row"><span>МОЛОКО «НАША КОРОВА»<small>1 л × 1 шт.</small></span><strong>78,10</strong></div>
-            <div class="paper-row"><span>ХЛЕБ<small>400 г × 1 шт.</small></span><strong>54,90</strong></div>
-            <div class="paper-row"><span>ЯЙЦА С1<small>10 шт. × 1 уп.</small></span><strong>119,90</strong></div>
-            <div class="paper-row paper-total"><span>ИТОГО</span><strong>252,90 ₽</strong></div>
-            <p class="paper-caption">Покупки становятся историей</p>
+            <p class="paper-title">ВКУСНО — И ТОЧКА</p>
+            <p class="paper-meta">КАССОВЫЙ ЧЕК · ПРИХОД<br>06.09.2026</p>
+            <div class="paper-row"><span>НАГГЕТСЫ · 9 ШТ.</span><strong>150,00</strong></div>
+            <div class="paper-row"><span>СОУС 1000 ОСТРОВОВ</span><strong>54,00</strong></div>
+            <div class="paper-row"><span>КАРТОФЕЛЬ ФРИ<small>Средняя порция</small></span><strong>113,00</strong></div>
+            <div class="paper-row"><span>СОУС КИСЛО-СЛАДКИЙ</span><strong>54,00</strong></div>
+            <div class="paper-row"><span>БИГ ЧИКЕН БУРГЕР<small>Кунжут</small></span><strong>392,00</strong></div>
+            <div class="paper-row"><span>ГРАНД ТОМАТНЫЙ РЕЛИШ</span><strong>355,00</strong></div>
+            <div class="paper-row paper-total"><span>ИТОГО</span><strong>1 118,00 ₽</strong></div>
           </div>
           <span class="receipt-arrow" aria-hidden="true">↘</span>
           <a class="screen-link" href="assets/app-prices-v2-880.webp" aria-label="Открыть полный экран «Цены» с демонстрационными данными">
             <img src="assets/app-prices-v2-440.webp" srcset="assets/app-prices-v2-440.webp 440w, assets/app-prices-v2-880.webp 880w" sizes="(max-width: 600px) 260px, 320px" alt="Настоящий экран Чекометра: личная инфляция +3,8% по 41 товару, месячный график и сверка товаров. Все данные демонстрационные." width="440" height="956" fetchpriority="high">
           </a>
         </div>
-        <figcaption class="screen-note">Примеры чека и экрана приложения.<br>Данные условные. <a href="assets/app-prices-v2-880.webp">Рассмотреть экран ↗</a></figcaption>
+        <figcaption class="screen-note">По реальному чеку от 6 сентября 2026.<br><a href="assets/app-prices-v2-880.webp">Экран приложения с демоданными ↗</a></figcaption>
       </figure>
     </section>
 
@@ -132,7 +133,7 @@
       </ol>
       <div class="section-heading example-heading">
         <h3>Из чека — в историю цен.</h3>
-        <p class="fine">Посмотрим на молоке «Наша корова», 1 л. Все покупки и суммы в примере условные.</p>
+        <p class="fine">Покупка во «Вкусно — и точка»: 6 позиций на 1 118 ₽.</p>
       </div>
       <div class="demo" data-demo>
         <div class="demo-tabs" role="tablist" aria-label="Шаги примера" hidden>
@@ -153,14 +154,16 @@
             <button type="button" class="button button-primary js-only" data-next="1" hidden>Посмотреть позиции</button>
           </div>
           <div class="receipt-wrap">
-            <div class="paper" aria-label="Условный чек на 252 рубля 90 копеек">
-              <p class="paper-title">МАГАЗИН У ДОМА</p>
-              <p class="paper-meta">18 сентября 2026<br>Пример чека</p>
-              <div class="paper-row"><span>Молоко «Наша корова»<small>1 л · 1 шт.</small></span><strong>78,10</strong></div>
-              <div class="paper-row"><span>Хлеб<small>400 г · 1 шт.</small></span><strong>54,90</strong></div>
-              <div class="paper-row"><span>Яйца С1<small>10 шт. · 1 уп.</small></span><strong>119,90</strong></div>
-              <div class="paper-row paper-total"><span>ИТОГО</span><strong>252,90 ₽</strong></div>
-              <p class="paper-caption">Демонстрационный пример</p>
+            <div class="paper" aria-label="Чек «Вкусно — и точка»: 6 позиций на 1118 рублей">
+              <p class="paper-title">ВКУСНО — И ТОЧКА</p>
+              <p class="paper-meta">6 сентября 2026<br>Кассовый чек · приход</p>
+              <div class="paper-row"><span>Наггетсы, 9 шт.</span><strong>150,00</strong></div>
+              <div class="paper-row"><span>Соус 1000 островов<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
+              <div class="paper-row"><span>Картофель фри<small>Средняя порция · 1 шт.</small></span><strong>113,00</strong></div>
+              <div class="paper-row"><span>Соус кисло-сладкий<small>1 шт. × 54,00</small></span><strong>54,00</strong></div>
+              <div class="paper-row"><span>Биг Чикен бургер<small>Кунжут · 1 шт.</small></span><strong>392,00</strong></div>
+              <div class="paper-row"><span>Гранд Томатный Релиш<small>1 шт. × 355,00</small></span><strong>355,00</strong></div>
+              <div class="paper-row paper-total"><span>ИТОГО</span><strong>1 118,00 ₽</strong></div>
             </div>
           </div>
         </div>
@@ -169,14 +172,17 @@
             <h3>Проверьте, что внутри</h3>
             <p>Вместо одной суммы — отдельные покупки. Проверьте распознанные позиции и предложенные категории перед сохранением.</p>
             <p>Если в чеке что-то прочиталось неверно, исправьте это в приложении.</p>
-            <button type="button" class="button button-primary js-only" data-next="2" hidden>Сравнить цену молока</button>
+            <button type="button" class="button button-primary js-only" data-next="2" hidden>Сравнить цену картофеля фри</button>
           </div>
           <div class="app-panel">
-            <div class="app-panel-head"><div><p>Магазин у дома</p><p class="fine">18 сентября · 3 позиции · 252,90 ₽</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
+            <div class="app-panel-head"><div><p>Вкусно — и точка</p><p class="fine">6 сентября · 6 позиций · 1 118 ₽</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
             <ul class="item-list">
-              <li><span>Молоко «Наша корова»<small>Продукты · 1 л · 1 шт.</small></span><strong>78,10 ₽</strong></li>
-              <li><span>Хлеб<small>Продукты · 400 г · 1 шт.</small></span><strong>54,90 ₽</strong></li>
-              <li><span>Яйца С1<small>Продукты · 10 шт. · 1 уп.</small></span><strong>119,90 ₽</strong></li>
+              <li><span>Наггетсы, 9 шт.<small>Кафе и рестораны</small></span><strong>150 ₽</strong></li>
+              <li><span>Соус 1000 островов<small>Кафе и рестораны · 1 шт.</small></span><strong>54 ₽</strong></li>
+              <li><span>Картофель фри<small>Средняя порция · 1 шт.</small></span><strong>113 ₽</strong></li>
+              <li><span>Соус кисло-сладкий<small>Кафе и рестораны · 1 шт.</small></span><strong>54 ₽</strong></li>
+              <li><span>Биг Чикен бургер<small>Кунжут · 1 шт.</small></span><strong>392 ₽</strong></li>
+              <li><span>Гранд Томатный Релиш<small>Кафе и рестораны · 1 шт.</small></span><strong>355 ₽</strong></li>
             </ul>
             <p class="review-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Позиции готовы к проверке</p>
           </div>
@@ -184,30 +190,29 @@
         <div class="demo-panel" id="demo-prices">
           <div class="step-copy">
             <h3>У покупки есть история</h3>
-            <p>То же молоко, та же упаковка 1 л. В прошлом чеке — 72,99 ₽, в новом — 78,10 ₽.</p>
+            <p>Та же средняя порция картофеля фри во «Вкусно — и точка». 6 сентября — 113 ₽, 12 октября — 115 ₽.</p>
             <p>Чекометр сопоставляет повторные покупки. Если нужно уточнение, предлагает сверить товары.</p>
-            <p><strong>Около +7% — для этого молока.</strong> Личная инфляция учитывает ваши повторные покупки.</p>
+            <p><strong>Около +1,8% — для этой порции.</strong> Личная инфляция учитывает ваши повторные покупки.</p>
           </div>
           <div class="app-panel">
-            <div class="app-panel-head"><div><p>Молоко «Наша корова»</p><p class="fine">1 л · две покупки · пример</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
-            <div class="price-head"><span class="price-current">78,10 ₽</span><span class="price-badge">≈ +7%</span></div>
+            <div class="app-panel-head"><div><p>Картофель фри</p><p class="fine">Средняя порция · две покупки · 2026</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
+            <div class="price-head"><span class="price-current">115 ₽</span><span class="price-badge">≈ +1,8%</span></div>
             <svg class="price-chart" viewBox="0 0 340 145" role="img" aria-labelledby="chart-title chart-desc">
-              <title id="chart-title">Изменение цены молока за две покупки</title><desc id="chart-desc">4 сентября — 72,99 рубля. 18 сентября — 78,10 рубля. Рост около 7 процентов.</desc>
+              <title id="chart-title">Цена средней порции картофеля фри за две покупки</title><desc id="chart-desc">6 сентября 2026 — 113 рублей. 12 октября 2026 — 115 рублей. Рост около 1,8 процента.</desc>
               <path class="chart-grid" d="M40 20H325M40 65H325M40 110H325"/>
-              <text class="chart-label" x="0" y="24">80 ₽</text><text class="chart-label" x="0" y="69">75 ₽</text><text class="chart-label" x="0" y="114">70 ₽</text>
-              <path class="chart-line" d="M60 83.09 305 37.1"/><circle class="chart-point" cx="60" cy="83.09" r="5"/><circle class="chart-point" cx="305" cy="37.1" r="5"/>
-              <circle data-chart-cursor cx="305" cy="37.1" r="10" fill="none" stroke="#f5f5f7" stroke-width="2"/>
-              <text class="chart-label" x="40" y="140">4 сентября</text><text class="chart-label" x="325" y="140" text-anchor="end">18 сентября</text>
+              <text class="chart-label" x="0" y="24">120 ₽</text><text class="chart-label" x="0" y="69">115 ₽</text><text class="chart-label" x="0" y="114">110 ₽</text>
+              <path class="chart-line" d="M60 83 305 65"/><circle class="chart-point" cx="60" cy="83" r="5"/><circle class="chart-point" cx="305" cy="65" r="5"/>
+              <circle data-chart-cursor cx="305" cy="65" r="10" fill="none" stroke="#f5f5f7" stroke-width="2"/>
+              <text class="chart-label" x="40" y="140">6 сентября</text><text class="chart-label" x="325" y="140" text-anchor="end">12 октября</text>
             </svg>
-            <div class="purchase-list" aria-label="Покупки молока">
-              <div class="purchase" data-static-price><small>4 сентября</small><strong>72,99 ₽</strong></div><div class="purchase" data-static-price><small>18 сентября</small><strong>78,10 ₽</strong></div>
-              <button type="button" class="purchase" aria-pressed="false" data-price="72.99" data-x="60" data-y="83.09" data-description="4 сентября: 72,99 ₽ за 1 л. Первая покупка в примере." hidden><small>4 сентября</small><strong>72,99 ₽</strong></button>
-              <button type="button" class="purchase" aria-pressed="true" data-price="78.10" data-x="305" data-y="37.1" data-description="18 сентября: 78,10 ₽ за 1 л. На 5,11 ₽ дороже первой покупки." hidden><small>18 сентября</small><strong>78,10 ₽</strong></button>
+            <div class="purchase-list" aria-label="Покупки средней порции картофеля фри">
+              <div class="purchase" data-static-price><small>6 сентября</small><strong>113 ₽</strong></div><div class="purchase" data-static-price><small>12 октября</small><strong>115 ₽</strong></div>
+              <button type="button" class="purchase" aria-pressed="false" data-price="113" data-x="60" data-y="83" data-description="6 сентября 2026: 113 ₽ за среднюю порцию." hidden><small>6 сентября</small><strong>113 ₽</strong></button>
+              <button type="button" class="purchase" aria-pressed="true" data-price="115" data-x="305" data-y="65" data-description="12 октября 2026: 115 ₽ за среднюю порцию. На 2 ₽ дороже предыдущей покупки." hidden><small>12 октября</small><strong>115 ₽</strong></button>
             </div>
-            <p class="price-annotation" data-price-annotation aria-live="polite">18 сентября: 78,10 ₽ за 1 л. На 5,11 ₽ дороже первой покупки.</p>
+            <p class="price-annotation" data-price-annotation aria-live="polite">12 октября 2026: 115 ₽ за среднюю порцию. На 2 ₽ дороже предыдущей покупки.</p>
           </div>
         </div>
-        <p class="demo-footnote">Интерактивная иллюстрация на условных данных. Здесь показана цена одного товара, а не личная инфляция пользователя.</p>
       </div>
     </section>
 
@@ -221,11 +226,11 @@
           <div class="text-links"><a href="/kalkulyator-lichnoy-inflyacii">Посчитать в калькуляторе</a><a href="/lichnaya-inflyaciya">Как считается инфляция</a></div>
         </div>
         <div class="price-story">
-          <p class="story-label">Молоко «Наша корова» · 1 л</p>
-          <div class="story-comparison"><div><small>Первый чек</small><strong>72,99 ₽</strong></div><div><small>Следующий чек</small><strong>78,10 ₽</strong></div></div>
+          <p class="story-label">Картофель фри · средняя порция</p>
+          <div class="story-comparison"><div><small>6 сентября 2026</small><strong>113 ₽</strong></div><div><small>12 октября 2026</small><strong>115 ₽</strong></div></div>
           <div class="story-rule" aria-hidden="true"></div>
-          <p class="story-result"><b>+5,11 ₽</b><span>за ту же упаковку</span></p>
-          <p class="fine">Около +7% для одного товара в нашем примере.<br>Ваш результат зависит от ваших покупок.</p>
+          <p class="story-result"><b>+2 ₽</b><span>за такую же порцию</span></p>
+          <p class="fine">+1,8% к цене одной порции во «Вкусно — и точка».</p>
         </div>
       </div>
     </section>
