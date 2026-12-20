@@ -172,7 +172,7 @@
             <h3>Проверьте, что внутри</h3>
             <p>Вместо одной суммы — отдельные покупки. Проверьте распознанные позиции и предложенные категории перед сохранением.</p>
             <p>Если в чеке что-то прочиталось неверно, исправьте это в приложении.</p>
-            <button type="button" class="button button-primary js-only" data-next="2" hidden>Сравнить цену картофеля фри</button>
+            <button type="button" class="button button-primary js-only" data-next="2" hidden>Сравнить цены год к году</button>
           </div>
           <div class="app-panel">
             <div class="app-panel-head"><div><p>Вкусно — и точка</p><p class="fine">6 сентября · 6 позиций · 1 118 ₽</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
@@ -189,28 +189,28 @@
         </div>
         <div class="demo-panel" id="demo-prices">
           <div class="step-copy">
-            <h3>У покупки есть история</h3>
-            <p>Та же средняя порция картофеля фри во «Вкусно — и точка». 6 сентября — 113 ₽, 12 октября — 115 ₽.</p>
-            <p>Чекометр сопоставляет повторные покупки. Если нужно уточнение, предлагает сверить товары.</p>
-            <p><strong>Около +1,8% — для этой порции.</strong> Личная инфляция учитывает ваши повторные покупки.</p>
+            <h3>А за год?</h3>
+            <p>Возьмём другую привычную трату — бензин. АИ-95 в «Роснефти»: 63,70 ₽ за литр в мае 2025-го и 71,20 ₽ в мае 2026-го.</p>
+            <p>В первом чеке — 19,11 л, во втором — 15,13 л. Сравниваем цену литра, чтобы разный объём заправки не искажал результат.</p>
+            <p><strong>Около +11,8% — к цене литра АИ-95.</strong> Личная инфляция учитывает ваши повторные покупки.</p>
           </div>
           <div class="app-panel">
-            <div class="app-panel-head"><div><p>Картофель фри</p><p class="fine">Средняя порция · две покупки · 2026</p></div><span class="category-mark"><svg class="icon" aria-hidden="true"><use href="#i-basket"/></svg></span></div>
-            <div class="price-head"><span class="price-current">115 ₽</span><span class="price-badge">≈ +1,8%</span></div>
+            <div class="app-panel-head"><div><p>Бензин АИ-95</p><p class="fine">Роснефть · цена за литр · год к году</p></div></div>
+            <div class="price-head"><span class="price-current">71,20 ₽</span><span class="price-badge">≈ +11,8%</span></div>
             <svg class="price-chart" viewBox="0 0 340 145" role="img" aria-labelledby="chart-title chart-desc">
-              <title id="chart-title">Цена средней порции картофеля фри за две покупки</title><desc id="chart-desc">6 сентября 2026 — 113 рублей. 12 октября 2026 — 115 рублей. Рост около 1,8 процента.</desc>
+              <title id="chart-title">Цена литра АИ-95: май 2025 и май 2026</title><desc id="chart-desc">22 мая 2025 — 63,70 рубля за литр. 16 мая 2026 — 71,20 рубля за литр. Разница 7,50 рубля, около 11,8 процента.</desc>
               <path class="chart-grid" d="M40 20H325M40 65H325M40 110H325"/>
-              <text class="chart-label" x="0" y="24">120 ₽</text><text class="chart-label" x="0" y="69">115 ₽</text><text class="chart-label" x="0" y="114">110 ₽</text>
-              <path class="chart-line" d="M60 83 305 65"/><circle class="chart-point" cx="60" cy="83" r="5"/><circle class="chart-point" cx="305" cy="65" r="5"/>
-              <circle data-chart-cursor cx="305" cy="65" r="10" fill="none" stroke="#f5f5f7" stroke-width="2"/>
-              <text class="chart-label" x="40" y="140">6 сентября</text><text class="chart-label" x="325" y="140" text-anchor="end">12 октября</text>
+              <text class="chart-label" x="0" y="24">80 ₽</text><text class="chart-label" x="0" y="69">70 ₽</text><text class="chart-label" x="0" y="114">60 ₽</text>
+              <path class="chart-line" d="M60 93.35 305 59.6"/><circle class="chart-point" cx="60" cy="93.35" r="5"/><circle class="chart-point" cx="305" cy="59.6" r="5"/>
+              <circle data-chart-cursor cx="305" cy="59.6" r="10" fill="none" stroke="#f5f5f7" stroke-width="2"/>
+              <text class="chart-label" x="40" y="140">Май 2025</text><text class="chart-label" x="325" y="140" text-anchor="end">Май 2026</text>
             </svg>
-            <div class="purchase-list" aria-label="Покупки средней порции картофеля фри">
-              <div class="purchase" data-static-price><small>6 сентября</small><strong>113 ₽</strong></div><div class="purchase" data-static-price><small>12 октября</small><strong>115 ₽</strong></div>
-              <button type="button" class="purchase" aria-pressed="false" data-price="113" data-x="60" data-y="83" data-description="6 сентября 2026: 113 ₽ за среднюю порцию." hidden><small>6 сентября</small><strong>113 ₽</strong></button>
-              <button type="button" class="purchase" aria-pressed="true" data-price="115" data-x="305" data-y="65" data-description="12 октября 2026: 115 ₽ за среднюю порцию. На 2 ₽ дороже предыдущей покупки." hidden><small>12 октября</small><strong>115 ₽</strong></button>
+            <div class="purchase-list" aria-label="Две заправки АИ-95 в мае разных лет">
+              <div class="purchase" data-static-price><small>22 мая 2025</small><strong>63,70 ₽</strong></div><div class="purchase" data-static-price><small>16 мая 2026</small><strong>71,20 ₽</strong></div>
+              <button type="button" class="purchase" aria-pressed="false" data-price="63.70" data-x="60" data-y="93.35" data-description="22 мая 2025: 63,70 ₽ за литр. Заправка 19,11 л — 1 217,31 ₽." hidden><small>22 мая 2025</small><strong>63,70 ₽</strong></button>
+              <button type="button" class="purchase" aria-pressed="true" data-price="71.20" data-x="305" data-y="59.6" data-description="16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽." hidden><small>16 мая 2026</small><strong>71,20 ₽</strong></button>
             </div>
-            <p class="price-annotation" data-price-annotation aria-live="polite">12 октября 2026: 115 ₽ за среднюю порцию. На 2 ₽ дороже предыдущей покупки.</p>
+            <p class="price-annotation" data-price-annotation aria-live="polite">16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽.</p>
           </div>
         </div>
       </div>
@@ -220,17 +220,17 @@
       <div class="shell analytics-layout">
         <div class="analytics-copy">
           <p class="eyebrow">02 / Личная инфляция</p>
-          <h2 id="analytics-title">Та же покупка.<br><em>Другая цена.</em></h2>
-          <p>Вы покупаете своё молоко, кофе и привычные продукты. Чекометр сравнивает повторные покупки, чтобы показать, как меняются цены именно для вас.</p>
+          <h2 id="analytics-title">Тот же бензин.<br><em>Год спустя.</em></h2>
+          <p>Заправки, кофе, продукты. Чекометр сравнивает повторные покупки, чтобы показать, как меняются цены именно для вас.</p>
           <p>Чем больше сопоставимых покупок, тем полнее история. Одного чека для личной инфляции недостаточно.</p>
           <div class="text-links"><a href="/kalkulyator-lichnoy-inflyacii">Посчитать в калькуляторе</a><a href="/lichnaya-inflyaciya">Как считается инфляция</a></div>
         </div>
         <div class="price-story">
-          <p class="story-label">Картофель фри · средняя порция</p>
-          <div class="story-comparison"><div><small>6 сентября 2026</small><strong>113 ₽</strong></div><div><small>12 октября 2026</small><strong>115 ₽</strong></div></div>
+          <p class="story-label">АИ-95 · Роснефть · цена за литр</p>
+          <div class="story-comparison"><div><small>22 мая 2025</small><strong>63,70 ₽</strong></div><div><small>16 мая 2026</small><strong>71,20 ₽</strong></div></div>
           <div class="story-rule" aria-hidden="true"></div>
-          <p class="story-result"><b>+2 ₽</b><span>за такую же порцию</span></p>
-          <p class="fine">+1,8% к цене одной порции во «Вкусно — и точка».</p>
+          <p class="story-result"><b>+7,50 ₽</b><span>за каждый литр · ≈ +11,8%</span></p>
+          <p class="fine">Если заправить 40 л, разница составит 300 ₽.</p>
         </div>
       </div>
     </section>

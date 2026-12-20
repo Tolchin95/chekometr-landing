@@ -113,9 +113,9 @@ h3{font-size:27px;font-weight:600;line-height:1.25;letter-spacing:-.045em}
 .item-list strong{font-weight:600;white-space:nowrap}
 .review-note{display:flex;align-items:center;gap:9px;color:var(--blue);font-size:14px;margin-top:20px}
 .review-note .icon{width:18px;height:18px}
-.price-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
-.price-current{font-size:35px;font-weight:600;letter-spacing:-.05em;line-height:1.1}
-.price-badge{display:inline-flex;padding:5px 10px;border-radius:8px;color:var(--orange);background:#342312;font-weight:600;font-size:16px}
+.price-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+.price-current{font-size:35px;font-weight:600;letter-spacing:-.05em;line-height:1.1;white-space:nowrap}
+.price-badge{display:inline-flex;padding:5px 10px;border-radius:8px;color:var(--orange);background:#342312;font-weight:600;font-size:16px;white-space:nowrap}
 .price-chart{display:block;width:100%;height:auto;margin:22px 0 8px;overflow:visible}
 .chart-grid{stroke:var(--line);stroke-width:1}
 .chart-line{fill:none;stroke:var(--blue);stroke-width:3}
@@ -143,7 +143,7 @@ button.purchase[aria-pressed="true"]{border-color:var(--blue);background:#142440
 .story-rule{height:2px;background:var(--accent);margin-bottom:30px;position:relative}
 .story-rule::before,.story-rule::after{content:"";position:absolute;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
 .story-rule::after{right:0}
-.story-result{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+.story-result{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin-bottom:14px}
 .story-result b{font-size:42px;line-height:1.2;color:var(--accent);letter-spacing:-.055em;font-weight:500}
 .story-result span{color:var(--muted);font-size:14px}
 .features-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:100px}
