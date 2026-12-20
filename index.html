@@ -104,7 +104,6 @@
             <div class="paper-row"><span>ГРАНД ТОМАТНЫЙ РЕЛИШ</span><strong>355,00</strong></div>
             <div class="paper-row paper-total"><span>ИТОГО</span><strong>1 118,00 ₽</strong></div>
           </div>
-          <span class="receipt-arrow" aria-hidden="true">↘</span>
           <a class="screen-link" href="assets/app-prices-v2-880.webp" aria-label="Открыть полный экран «Цены» с демонстрационными данными">
             <img src="assets/app-prices-v2-440.webp" srcset="assets/app-prices-v2-440.webp 440w, assets/app-prices-v2-880.webp 880w" sizes="(max-width: 600px) 260px, 320px" alt="Настоящий экран Чекометра: личная инфляция +3,8% по 41 товару, месячный график и сверка товаров. Все данные демонстрационные." width="440" height="956" fetchpriority="high">
           </a>
@@ -113,33 +112,16 @@
       </figure>
     </section>
 
-    <div class="intro-band">
-      <div class="shell intro-line" aria-label="От чека к истории цен">
-        <span>Фото или письмо</span><b aria-hidden="true">→</b><span>Позиции чека</span><b aria-hidden="true">→</b><span>История ваших цен</span>
-      </div>
-    </div>
-
     <section class="shell section" id="method" aria-labelledby="method-title">
       <div class="section-heading">
-        <div><p class="eyebrow">01 / Как это работает</p><h2 id="method-title">Вносите траты.<br>Как удобно вам.</h2></div>
-        <p class="fine">По чеку, голосом, вручную или из банка — всё в одной ленте.</p>
-      </div>
-      <ol class="entry-methods" role="list" aria-label="Способы ввода трат">
-        <li><span class="entry-number" aria-hidden="true">01</span><div><h3>Фото чека</h3><p>Сфотографируйте чек или выберите снимок из галереи. Проверьте распознанные товары, количество и цены.</p></div></li>
-        <li><span class="entry-number" aria-hidden="true">02</span><div><h3>Электронный чек</h3><p>Перешлите письмо на личный адрес из профиля Чекометра. Готовый чек появится в очереди на проверку.</p></div></li>
-        <li><span class="entry-number" aria-hidden="true">03</span><div><h3>Голосом</h3><p>Скажите: «Кофе 250 и такси 480». Проверьте распознанные операции, суммы и категории перед сохранением.</p></div></li>
-        <li><span class="entry-number" aria-hidden="true">04</span><div><h3>Вручную</h3><p>Укажите сумму, категорию и детали покупки. Можно записать расход или доход, даже если чека нет.</p></div></li>
-        <li><span class="entry-number" aria-hidden="true">05</span><div><h3>Из банка</h3><p>Подключайте Т-Банк и Альфа-Банк в России с Plus. Подписка нужна для подключения и новых импортов, включая обновление кэшбэка.</p></div></li>
-      </ol>
-      <div class="section-heading example-heading">
-        <h3>Из чека — в историю цен.</h3>
-        <p class="fine">Покупка во «Вкусно — и точка»: 6 позиций на 1 118 ₽.</p>
+        <div><h2 id="method-title">От чека<br>к истории цен</h2></div>
+        <p class="fine">Покажем на реальной покупке: 6 позиций на 1 118 ₽.</p>
       </div>
       <div class="demo" data-demo>
         <div class="demo-tabs" role="tablist" aria-label="Шаги примера" hidden>
-          <button class="demo-tab" type="button" role="tab" id="demo-tab-receipt" aria-controls="demo-receipt" aria-selected="true" data-step="0"><span class="tab-number" aria-hidden="true">01</span> Чек</button>
-          <button class="demo-tab" type="button" role="tab" id="demo-tab-items" aria-controls="demo-items" aria-selected="false" tabindex="-1" data-step="1"><span class="tab-number" aria-hidden="true">02</span> Позиции</button>
-          <button class="demo-tab" type="button" role="tab" id="demo-tab-prices" aria-controls="demo-prices" aria-selected="false" tabindex="-1" data-step="2"><span class="tab-number" aria-hidden="true">03</span> Цены</button>
+          <button class="demo-tab" type="button" role="tab" id="demo-tab-receipt" aria-controls="demo-receipt" aria-selected="true" data-step="0">Чек</button>
+          <button class="demo-tab" type="button" role="tab" id="demo-tab-items" aria-controls="demo-items" aria-selected="false" tabindex="-1" data-step="1">Позиции</button>
+          <button class="demo-tab" type="button" role="tab" id="demo-tab-prices" aria-controls="demo-prices" aria-selected="false" tabindex="-1" data-step="2">Цены</button>
         </div>
         <div class="demo-panel" id="demo-receipt">
           <div class="step-copy">
@@ -214,12 +196,19 @@
           </div>
         </div>
       </div>
+      <div class="other-entry">
+        <h3>Трату можно добавить и без чека</h3>
+        <ul class="entry-methods" role="list" aria-label="Другие способы ввода трат">
+          <li><div><h3>Голосом</h3><p>Скажите: «Кофе 250 и такси 480». Проверьте распознанные операции, суммы и категории перед сохранением.</p></div></li>
+          <li><div><h3>Вручную</h3><p>Укажите сумму, категорию и детали покупки. Можно записать расход или доход, даже если чека нет.</p></div></li>
+          <li><div><h3>Из банка</h3><p>Подключайте Т-Банк и Альфа-Банк в России с Plus. Подписка нужна для подключения и новых импортов, включая обновление кэшбэка.</p></div></li>
+        </ul>
+      </div>
     </section>
 
     <section class="section analytics-section" id="analytics" aria-labelledby="analytics-title">
       <div class="shell analytics-layout">
         <div class="analytics-copy">
-          <p class="eyebrow">02 / Личная инфляция</p>
           <h2 id="analytics-title">Тот же бензин.<br><em>Год спустя.</em></h2>
           <p>Заправки, кофе, продукты. Чекометр сравнивает повторные покупки, чтобы показать, как меняются цены именно для вас.</p>
           <p>Чем больше сопоставимых покупок, тем полнее история. Одного чека для личной инфляции недостаточно.</p>
@@ -237,19 +226,18 @@
 
     <section class="shell section" id="features" aria-labelledby="features-title">
       <div class="features-layout">
-        <div class="features-heading"><p class="eyebrow">03 / Картина расходов</p><h2 id="features-title">Вся корзина.<br>До последней<br>позиции.</h2><p class="fine">От общей суммы за месяц — до конкретной позиции в чеке.</p></div>
+        <div class="features-heading"><h2 id="features-title">Понятно, куда<br> уходят деньги</h2><p class="fine">От общей суммы за месяц — до конкретной позиции в чеке.</p></div>
         <ul class="feature-list">
-          <li><span class="feature-number" aria-hidden="true">01</span><div><h3>Расходы по категориям</h3><p>Посмотрите, сколько уходит на продукты, транспорт и другие покупки. Откройте категорию, чтобы увидеть детали.</p></div></li>
-          <li><span class="feature-number" aria-hidden="true">02</span><div><h3>Покупки за других</h3><p>Отметьте позиции, за которые вам вернут деньги, и следите за возвратами в отдельном списке.</p></div></li>
-          <li><span class="feature-number" aria-hidden="true">03</span><div><h3>Расходы без чека</h3><p>Проезд, стрижку или другую трату можно надиктовать или добавить вручную. Доходы тоже можно записывать в приложении.</p></div></li>
+          <li><div><h3>Расходы по категориям</h3><p>Посмотрите, сколько уходит на продукты, транспорт и другие покупки. Откройте категорию, чтобы увидеть детали.</p></div></li>
+          <li><div><h3>Покупки за других</h3><p>Отметьте позиции, за которые вам вернут деньги, и следите за возвратами в отдельном списке.</p></div></li>
+          <li><div><h3>Расходы без чека</h3><p>Проезд, стрижку или другую трату можно надиктовать или добавить вручную. Доходы тоже можно записывать в приложении.</p></div></li>
         </ul>
       </div>
     </section>
 
     <section class="shell section pricing-section" id="pricing" aria-labelledby="pricing-title">
       <div class="section-heading">
-        <div><p class="eyebrow">04 / Тарифы</p><h2 id="pricing-title">Выберите свой тариф.</h2></div>
-        <p class="fine">Начните бесплатно. Plus расширит лимиты и возможности.</p>
+        <div><h2 id="pricing-title">Бесплатно или с Plus</h2></div>
       </div>
       <div class="plans">
         <article class="plan" aria-labelledby="plan-free-title">
@@ -285,7 +273,7 @@
     </section>
 
     <section class="shell section resources" id="materials" aria-labelledby="materials-title">
-      <div class="section-heading"><div><p class="eyebrow">05 / Разобраться в цифрах</p><h2 id="materials-title">Почитать. Посчитать.</h2></div><a href="/materialy">Все материалы</a></div>
+      <div class="section-heading"><div><h2 id="materials-title">Разберитесь в своих ценах</h2></div><a href="/materialy">Все материалы</a></div>
       <nav class="resource-list" aria-label="Статьи и калькуляторы">
         <a href="/kalkulyator-lichnoy-inflyacii"><span>Калькулятор личной инфляции</span><small>Калькулятор</small></a>
         <a href="/kalkulyator-tsena-za-kg-litr"><span>Цена за килограмм и литр</span><small>Калькулятор</small></a>
@@ -297,26 +285,28 @@
     </section>
 
     <section class="shell section faq-section" id="faq" aria-labelledby="faq-title">
-      <div class="faq-layout">
-        <div><p class="eyebrow">06 / Перед первым чеком</p><h2 id="faq-title">Есть вопросы?</h2><div class="text-links"><a href="/faq">Все вопросы и ответы</a></div></div>
-        <div class="faq-list">
+      <div class="section-heading"><h2 id="faq-title">Вопросы о Чекометре</h2><a href="/faq">Все вопросы и ответы <span aria-hidden="true">↗</span></a></div>
+      <div class="faq-columns">
+        <div class="faq-group" aria-labelledby="faq-group-0"><h3 id="faq-group-0">О приложении</h3><div class="faq-list">
           <details><summary>Чек пришёл на почту. Как его добавить?</summary><p>Найдите личный адрес для чеков в профиле Чекометра и перешлите на него письмо с электронным чеком. После распознавания чек появится в очереди на проверку.</p></details>
           <details><summary>Когда появится личная инфляция?</summary><p>Когда накопятся сопоставимые повторные покупки. Первый чек начинает историю. Следующие помогают увидеть, как изменились цены. <a href="/lichnaya-inflyaciya">Подробнее о личной инфляции</a>.</p></details>
           <details><summary>А если чек распознан с ошибкой?</summary><p>Проверьте позиции перед сохранением: название, цену, количество и категорию можно исправить. Если нужна помощь, напишите в <a href="/support">поддержку</a>.</p></details>
+          <details><summary>Чекометр есть на Android?</summary><p>Версия для Android почти готова. Скоро. Для iPhone Чекометр уже доступен в App Store.</p></details>
+          <details><summary>Как обрабатываются мои данные?</summary><p>Порядок обработки данных описан в <a href="/privacy">политике конфиденциальности</a>, условия использования — в <a href="/terms">пользовательском соглашении</a>. По вопросам аккаунта и удаления данных обратитесь в <a href="/support">поддержку</a>.</p></details>
+        </div></div>
+        <div class="faq-group" aria-labelledby="faq-group-1"><h3 id="faq-group-1">О тарифах и доступе</h3><div class="faq-list">
           <details><summary>Сколько стоит Чекометр?</summary><p>Есть бесплатный тариф. Plus — 199 ₽ в месяц или 1 490 ₽ в год в российском App Store. Годовой тариф дешевле 12 месячных оплат на 898 ₽, примерно на 38%. Итоговые условия подписки показаны в приложении перед оформлением. <a href="#pricing">Сравнить возможности и лимиты</a>.</p></details>
           <details><summary>Сколько чеков можно распознать бесплатно?</summary><p>На весь срок аккаунта доступны 5 успешных распознаваний по фото и отдельно 5 успешных распознаваний из электронной почты. Это два отдельных лимита. Ошибка распознавания не расходует остаток. Повторная выдача того же ранее учтённого результата не расходует лимит повторно.</p></details>
           <details><summary>Что происходит с бесплатным остатком во время Plus?</summary><p>Пока Plus активен, включая пробный доступ, бесплатный остаток по фото и почте не расходуется. После окончания Plus сохраняется прежний неизрасходованный остаток. Новые бесплатные распознавания при этом не начисляются.</p></details>
           <details><summary>Что делать, если письмо отправлено сверх бесплатного лимита?</summary><p>Если бесплатный лимит распознаваний по почте исчерпан, новое письмо вызывает сообщение об этом во входящих. После подключения Plus такое письмо не разбирается автоматически: его нужно переслать на личный адрес Чекометра ещё раз.</p></details>
           <details><summary>Нужен ли Plus для банков, подключённых раньше?</summary><p>Да. Plus требуется для подключения банков и любых новых импортов, в том числе из уже подключённых банков. Это относится и к автоматическому обновлению кэшбэка. Для старых подключений отдельного переходного периода нет.</p></details>
           <details><summary>Что будет с ранее загруженными операциями и чеками?</summary><p>Ранее загруженные операции и чеки остаются доступны. Требование Plus для банков относится к подключению и новым импортам, включая автоматическое обновление кэшбэка.</p></details>
-          <details><summary>Чекометр есть на Android?</summary><p>Версия для Android почти готова. Скоро. Для iPhone Чекометр уже доступен в App Store.</p></details>
-          <details><summary>Как обрабатываются мои данные?</summary><p>Порядок обработки данных описан в <a href="/privacy">политике конфиденциальности</a>, условия использования — в <a href="/terms">пользовательском соглашении</a>. По вопросам аккаунта и удаления данных обратитесь в <a href="/support">поддержку</a>.</p></details>
-        </div>
+        </div></div>
       </div>
     </section>
 
     <section class="shell install" aria-labelledby="install-title">
-      <div><p class="eyebrow">Начните свою историю цен</p><h2 id="install-title">Большая история<br>с маленького чека.</h2><p>Сфотографируйте чек или перешлите его из почты. А траты без чека добавьте голосом или вручную.</p></div>
+      <div><h2 id="install-title">Начните со своего<br> следующего чека</h2><p>Сфотографируйте чек или перешлите его из почты. А траты без чека добавьте голосом или вручную.</p></div>
       <div class="install-action"><a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>Скачать в App Store</a><span class="fine">Для iPhone · Android — скоро</span></div>
     </section>
   </main>
