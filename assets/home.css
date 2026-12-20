@@ -196,12 +196,18 @@ button.purchase[aria-pressed="true"]{border-color:var(--blue);background:#142440
 .plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--text);background:#fff}
 .plan{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:40px 42px}
 .plan h3{font-family:var(--display);font-weight:600;font-size:24px;letter-spacing:-.035em}
+.plan h3{display:flex;align-items:center;gap:12px;min-height:48px}
+.plan-icon{display:grid;place-items:center;flex:none;width:48px;height:48px;border-radius:14px;background:linear-gradient(90deg,#6b5aff,#aa31ff)}
+.plan-icon img{width:24px;height:24px;filter:invert(1)}
 .plan--paid{--text:#f3f3ef;--muted:#bdbdb7;--quiet:#a9a9a2;--line:#3a3a36;color:var(--text);background:#121212}
 .plan-price{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;margin:22px 0 10px}
 .plan-price b{font-size:58px;font-weight:500;line-height:1.1;letter-spacing:-.055em;white-space:nowrap}
 .plan-price span{font-size:15px;color:var(--muted)}
 .plan-year{font-size:18px;line-height:1.5;color:var(--accent)}
 .plan-year strong{font-weight:600;white-space:nowrap}
+.plan-savings{margin-top:12px;font-size:14px;line-height:1.55;color:var(--muted)}
+.plan-savings strong{display:block;color:var(--text);font-weight:500}
+.plan-savings span{display:block;margin-top:3px;font-size:12px}
 .plan-description{font-size:16px;line-height:1.5;color:var(--muted)}
 .plan-features{align-self:stretch;flex:1;margin:28px 0 32px;padding:0;list-style:none}
 .plan-features li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
