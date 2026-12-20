@@ -100,31 +100,8 @@ h3{font-size:27px;font-weight:600;line-height:1.25;letter-spacing:-.045em}
 .receipt-scenes{width:100%;min-width:0;min-height:620px;display:grid;place-items:center}
 .receipt-scene{width:100%;margin:0;grid-area:1/1}
 .camera-scene{display:flex;justify-content:center}
-.capture-phone{width:min(100%,324px);border:7px solid #252527;border-radius:38px;background:#050505;color:#f5f5f7;overflow:hidden;box-shadow:0 18px 34px #1818151a}
-.camera-top{height:52px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:500}
-.camera-top svg,.camera-gallery svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.camera-view{position:relative;container-type:inline-size;aspect-ratio:3/4.3;overflow:hidden;background:linear-gradient(125deg,#d9d8d0,#b9b8b0)}
-.camera-instruction{position:absolute;top:14px;left:8px;right:8px;text-align:center;color:#fff;text-shadow:0 1px 5px #0009;font-size:11px}
-.camera-document{position:absolute;inset:13% 9%;display:grid;place-items:center}
-.camera-document .camera-paper{width:100%;margin:0;padding:5cqw 4.5cqw 6cqw;font-size:2.7cqw;transform:rotate(-3deg);box-shadow:5px 12px 25px #35352f35}
-.camera-paper .paper-title{font-size:3cqw;letter-spacing:.05em}
-.camera-paper .paper-meta{font-size:2.3cqw;margin:2.2cqw 0 2.5cqw;line-height:1.5}
-.camera-paper .paper-row{padding:1.6cqw 0;gap:2.5cqw}
-.camera-paper .paper-row span{max-width:75%}
-.camera-paper .paper-row small{font-size:2.2cqw;margin-top:.9cqw}
-.camera-paper .paper-total{font-size:3cqw;padding-bottom:0}
-.camera-frame{position:absolute;inset:10% 5%;pointer-events:none}
-.camera-frame i{position:absolute;width:25px;height:25px;border-color:#fff;border-style:solid;border-width:0;border-radius:2px}
-.camera-frame i:nth-child(1){top:0;left:0;border-top-width:2px;border-left-width:2px}
-.camera-frame i:nth-child(2){top:0;right:0;border-top-width:2px;border-right-width:2px}
-.camera-frame i:nth-child(3){bottom:0;left:0;border-bottom-width:2px;border-left-width:2px}
-.camera-frame i:nth-child(4){bottom:0;right:0;border-bottom-width:2px;border-right-width:2px}
-.camera-zoom{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#0007;color:#fff;font-size:10px}
-.camera-controls{height:88px;display:flex;align-items:center;justify-content:space-around;gap:20px;padding:0 22px}
-.camera-gallery,.camera-controls-spacer{width:32px;height:32px}
-.camera-gallery{display:grid;place-items:center;border:1px solid #62626a;border-radius:8px;color:#d9d9df}
-.camera-shutter{width:60px;height:60px;border:3px solid #fff;border-radius:50%;padding:4px;background:#fff;background-clip:content-box}
-.phone-home-indicator{display:block;width:90px;height:4px;border-radius:3px;background:#fff;margin:3px auto 10px}
+.capture-phone{width:min(100%,324px);border:6px solid #252527;border-radius:42px;background:#000;overflow:hidden;box-shadow:0 18px 34px #1818151a}
+.capture-phone img{display:block;width:100%;height:auto;aspect-ratio:1320/2868}
 .email-scene{display:flex;visibility:hidden;flex-direction:column;align-items:center;color:#f5f5f7;width:min(100%,390px)}
 #demo-receipt:has(input[value="email"]:checked) .camera-scene{visibility:hidden}
 #demo-receipt:has(input[value="email"]:checked) .email-scene{visibility:visible}
