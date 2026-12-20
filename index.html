@@ -68,13 +68,13 @@
     <div class="shell header-inner">
       <a class="brand" href="/" aria-label="Чекометр — главная"><img src="assets/chekometr-app-icon.png" alt="" width="36" height="36">Чекометр</a>
       <nav class="desktop-nav" aria-label="Основная навигация">
-        <a href="#method">Как работает</a><a href="#analytics">Личная инфляция</a><a href="#features">Возможности</a><a href="/materialy">Материалы</a>
+        <a href="#method">Как работает</a><a href="#analytics">Личная инфляция</a><a href="#pricing">Тарифы</a><a href="/materialy">Материалы</a>
       </nav>
       <div class="header-actions">
         <a class="button button-store button-small" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
         <details class="mobile-menu">
           <summary aria-label="Меню сайта"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></summary>
-          <nav aria-label="Мобильная навигация"><a href="#method">Как работает</a><a href="#analytics">Личная инфляция</a><a href="#features">Возможности</a><a href="/materialy">Материалы</a><a href="/faq">Вопросы</a><a href="/support">Поддержка</a></nav>
+          <nav aria-label="Мобильная навигация"><a href="#method">Как работает</a><a href="#analytics">Личная инфляция</a><a href="#features">Возможности</a><a href="#pricing">Тарифы</a><a href="/materialy">Материалы</a><a href="/faq">Вопросы</a><a href="/support">Поддержка</a></nav>
         </details>
       </div>
     </div>
@@ -85,12 +85,12 @@
       <div class="hero-copy">
         <p class="eyebrow">Чекометр для iPhone</p>
         <h1 id="hero-title">Ваша<br>инфляция.<span>По вашим чекам.</span></h1>
-        <p class="hero-lead">Сфотографируйте чек или перешлите его из почты. Чекометр разберёт покупки по позициям и покажет, как меняются ваши цены.</p>
+        <p class="hero-lead">Добавляйте чеки по фото или из почты. Записывайте траты голосом и вручную. Следите за ценами своих привычных покупок.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>Скачать в App Store</a>
           <a class="button button-quiet" href="#method" aria-label="Посмотреть пример: как работает Чекометр">Пример <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="fine">Для iPhone · условия подписки — в приложении</p>
+        <div class="hero-availability"><span class="platform-status">Android — скоро</span><a href="#pricing">Бесплатно и по подписке</a></div>
       </div>
       <figure class="hero-visual">
         <div class="hero-composition">
@@ -120,8 +120,19 @@
 
     <section class="shell section" id="method" aria-labelledby="method-title">
       <div class="section-heading">
-        <div><p class="eyebrow">01 / Как это работает</p><h2 id="method-title">Один чек.<br>Начало истории.</h2></div>
-        <p class="fine">Короткий пример с молоком «Наша корова», 1 л. Все покупки и суммы здесь условные.</p>
+        <div><p class="eyebrow">01 / Как это работает</p><h2 id="method-title">Вносите траты.<br>Как удобно вам.</h2></div>
+        <p class="fine">По чеку, голосом, вручную или из банка — всё в одной ленте.</p>
+      </div>
+      <ol class="entry-methods" role="list" aria-label="Способы ввода трат">
+        <li><span class="entry-number" aria-hidden="true">01</span><div><h3>Фото чека</h3><p>Сфотографируйте чек или выберите снимок из галереи. Проверьте распознанные товары, количество и цены.</p></div></li>
+        <li><span class="entry-number" aria-hidden="true">02</span><div><h3>Электронный чек</h3><p>Перешлите письмо на личный адрес из профиля Чекометра. Готовый чек появится в очереди на проверку.</p></div></li>
+        <li><span class="entry-number" aria-hidden="true">03</span><div><h3>Голосом</h3><p>Скажите: «Кофе 250 и такси 480». Проверьте распознанные операции, суммы и категории перед сохранением.</p></div></li>
+        <li><span class="entry-number" aria-hidden="true">04</span><div><h3>Вручную</h3><p>Укажите сумму, категорию и детали покупки. Можно записать расход или доход, даже если чека нет.</p></div></li>
+        <li><span class="entry-number" aria-hidden="true">05</span><div><h3>Из банка</h3><p>Импортируйте операции из поддерживаемых банков. Доступные подключения показаны в приложении.</p></div></li>
+      </ol>
+      <div class="section-heading example-heading">
+        <h3>Из чека — в историю цен.</h3>
+        <p class="fine">Посмотрим на молоке «Наша корова», 1 л. Все покупки и суммы в примере условные.</p>
       </div>
       <div class="demo" data-demo>
         <div class="demo-tabs" role="tablist" aria-label="Шаги примера" hidden>
@@ -225,13 +236,47 @@
         <ul class="feature-list">
           <li><span class="feature-number" aria-hidden="true">01</span><div><h3>Расходы по категориям</h3><p>Посмотрите, сколько уходит на продукты, транспорт и другие покупки. Откройте категорию, чтобы увидеть детали.</p></div></li>
           <li><span class="feature-number" aria-hidden="true">02</span><div><h3>Покупки за других</h3><p>Отметьте позиции, за которые вам вернут деньги, и следите за возвратами в отдельном списке.</p></div></li>
-          <li><span class="feature-number" aria-hidden="true">03</span><div><h3>Расходы без чека</h3><p>Проезд, стрижку или другую трату можно добавить вручную. Доходы тоже можно записывать в приложении.</p></div></li>
+          <li><span class="feature-number" aria-hidden="true">03</span><div><h3>Расходы без чека</h3><p>Проезд, стрижку или другую трату можно надиктовать или добавить вручную. Доходы тоже можно записывать в приложении.</p></div></li>
         </ul>
       </div>
     </section>
 
+    <section class="shell section pricing-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">04 / Тарифы</p><h2 id="pricing-title">Выберите свой тариф.</h2></div>
+        <p class="fine">Начните бесплатно. Unlimited расширит лимиты и возможности.</p>
+      </div>
+      <div class="plans">
+        <article class="plan" aria-labelledby="plan-free-title">
+          <h3 id="plan-free-title">Бесплатный</h3>
+          <p class="plan-price"><b>0 ₽</b><span>без подписки</span></p>
+          <p class="plan-description">Для повседневного учёта и первых чеков.</p>
+          <ul class="plan-features" role="list">
+            <li>Ручной и голосовой ввод трат</li>
+            <li>2 чека в день — фото и почта суммарно</li>
+            <li>История цен для 4 товаров на выбор</li>
+            <li>Карты магазинов и ручной учёт кэшбэка</li>
+          </ul>
+          <a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener">Начать бесплатно</a>
+        </article>
+        <article class="plan plan--paid" aria-labelledby="plan-paid-title">
+          <h3 id="plan-paid-title">Unlimited</h3>
+          <p class="plan-price"><b>199 ₽</b><span>в месяц</span></p>
+          <p class="plan-year">или <strong>1 490 ₽</strong> в год</p>
+          <ul class="plan-features" role="list">
+            <li>Все возможности бесплатного тарифа</li>
+            <li>Фото и электронные чеки без дневного лимита</li>
+            <li>История цен на все товары</li>
+            <li>Импорт операций и обновление кэшбэка из поддерживаемых банков</li>
+          </ul>
+          <a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener">Скачать и выбрать тариф</a>
+        </article>
+      </div>
+      <p class="pricing-note">Цены для <a href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener">российского App Store</a>, где подписка называется Premium. Итоговая цена и условия подписки показаны в приложении перед оформлением. Доступные банковские подключения также указаны в приложении.</p>
+    </section>
+
     <section class="shell section resources" id="materials" aria-labelledby="materials-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / Разобраться в цифрах</p><h2 id="materials-title">Почитать. Посчитать.</h2></div><a href="/materialy">Все материалы</a></div>
+      <div class="section-heading"><div><p class="eyebrow">05 / Разобраться в цифрах</p><h2 id="materials-title">Почитать. Посчитать.</h2></div><a href="/materialy">Все материалы</a></div>
       <nav class="resource-list" aria-label="Статьи и калькуляторы">
         <a href="/kalkulyator-lichnoy-inflyacii"><span>Калькулятор личной инфляции</span><small>Калькулятор</small></a>
         <a href="/kalkulyator-tsena-za-kg-litr"><span>Цена за килограмм и литр</span><small>Калькулятор</small></a>
@@ -244,20 +289,21 @@
 
     <section class="shell section faq-section" id="faq" aria-labelledby="faq-title">
       <div class="faq-layout">
-        <div><p class="eyebrow">05 / Перед первым чеком</p><h2 id="faq-title">Есть вопросы?</h2><div class="text-links"><a href="/faq">Все вопросы и ответы</a></div></div>
+        <div><p class="eyebrow">06 / Перед первым чеком</p><h2 id="faq-title">Есть вопросы?</h2><div class="text-links"><a href="/faq">Все вопросы и ответы</a></div></div>
         <div class="faq-list">
           <details><summary>Чек пришёл на почту. Как его добавить?</summary><p>Найдите личный адрес для чеков в профиле Чекометра и перешлите на него письмо с электронным чеком. После распознавания чек появится в очереди на проверку.</p></details>
           <details><summary>Когда появится личная инфляция?</summary><p>Когда накопятся сопоставимые повторные покупки. Первый чек начинает историю. Следующие помогают увидеть, как изменились цены. <a href="/lichnaya-inflyaciya">Подробнее о личной инфляции</a>.</p></details>
           <details><summary>А если чек распознан с ошибкой?</summary><p>Проверьте позиции перед сохранением: название, цену, количество и категорию можно исправить. Если нужна помощь, напишите в <a href="/support">поддержку</a>.</p></details>
-          <details><summary>Сколько стоит Чекометр?</summary><p>Актуальные тарифы, лимиты и условия подписки показаны в приложении перед оформлением. <a href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener">Открыть Чекометр в App Store</a>.</p></details>
+          <details><summary>Сколько стоит Чекометр?</summary><p>Есть бесплатный тариф. Unlimited — 199 ₽ в месяц или 1 490 ₽ в год в российском App Store. <a href="#pricing">Сравнить возможности и лимиты</a>. Итоговые условия подписки показаны в приложении перед оформлением.</p></details>
+          <details><summary>Чекометр есть на Android?</summary><p>Версия для Android почти готова. Скоро. Для iPhone Чекометр уже доступен в App Store.</p></details>
           <details><summary>Как обрабатываются мои данные?</summary><p>Порядок обработки данных описан в <a href="/privacy">политике конфиденциальности</a>, условия использования — в <a href="/terms">пользовательском соглашении</a>. По вопросам аккаунта и удаления данных обратитесь в <a href="/support">поддержку</a>.</p></details>
         </div>
       </div>
     </section>
 
     <section class="shell install" aria-labelledby="install-title">
-      <div><p class="eyebrow">Начните свою историю цен</p><h2 id="install-title">Большая история<br>с маленького чека.</h2><p>Сфотографируйте его или перешлите из почты. Первая покупка станет точкой отсчёта.</p></div>
-      <div class="install-action"><a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>Скачать в App Store</a><span class="fine">Для iPhone</span></div>
+      <div><p class="eyebrow">Начните свою историю цен</p><h2 id="install-title">Большая история<br>с маленького чека.</h2><p>Сфотографируйте чек или перешлите его из почты. А траты без чека добавьте голосом или вручную.</p></div>
+      <div class="install-action"><a class="button button-primary" href="https://apps.apple.com/ru/app/чекометр/id6775617473" target="_blank" rel="noopener"><svg class="apple" aria-hidden="true"><use href="#i-apple"/></svg>Скачать в App Store</a><span class="fine">Для iPhone · Android — скоро</span></div>
     </section>
   </main>
 
