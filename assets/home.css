@@ -67,7 +67,7 @@ h3{font-size:27px;font-weight:600;line-height:1.25;letter-spacing:-.045em}
 .hero-receipt .paper-total{font-size:14px}
 
 .screen-link{position:absolute;right:0;top:170px;display:block;width:320px;height:400px;border:6px solid #151517;border-radius:24px;background:#000;overflow:hidden;box-shadow:0 20px 40px #18181528;transform:rotate(1deg)}
-.screen-link img{width:100%;max-width:none;transform:translateY(-8%);aspect-ratio:1320/2868;object-fit:contain}
+.screen-link img{width:100%;max-width:none;transform:translateY(-6.5%);aspect-ratio:1320/2868;object-fit:contain}
 .screen-note{font-size:11px;line-height:1.65;color:var(--quiet);text-align:right;padding-right:2px;margin-top:8px}
 .screen-note a{white-space:nowrap}
 
