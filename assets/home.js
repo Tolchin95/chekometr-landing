@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  // The full example lives in HTML. JavaScript only adds step navigation.
+  // The full example lives in HTML; JavaScript adds navigation and purchase selection.
   const demo = document.querySelector('[data-demo]');
   if (demo) {
     const tabs = [...demo.querySelectorAll('[data-step]')];
@@ -41,16 +41,43 @@
 
     const purchases = [...demo.querySelectorAll('[data-price]')];
     const annotation = demo.querySelector('[data-price-annotation]');
-    const cursor = demo.querySelector('[data-chart-cursor]');
-    purchases.forEach(button => {
+    const points = [...demo.querySelectorAll('[data-chart-point]')];
+    const plot = demo.querySelector('[data-fuel-plot]');
+    const guide = demo.querySelector('[data-fuel-guide]');
+    const selectPurchase = index => {
+      const button = purchases[index];
+      purchases.forEach((other, i) => other.setAttribute('aria-pressed', String(i === index)));
+      points.forEach((point, i) => { point.dataset.selected = String(i === index); });
+      annotation.textContent = button.dataset.description;
+      demo.querySelector('[data-fuel-date]').textContent = button.dataset.date;
+      demo.querySelector('[data-fuel-price]').textContent = button.dataset.price.replace('.', ',');
+      demo.querySelector('[data-fuel-change]').textContent = button.dataset.change;
+      demo.querySelector('[data-fuel-baseline]').hidden = index === 0;
+      guide.style.left = points[index].style.left;
+    };
+    purchases.forEach((button, index) => {
       button.hidden = false;
-      button.addEventListener('click', () => {
-        purchases.forEach(other => other.setAttribute('aria-pressed', String(other === button)));
-        annotation.textContent = button.dataset.description;
-        cursor.setAttribute('cx', button.dataset.x);
-        cursor.setAttribute('cy', button.dataset.y);
+      button.addEventListener('click', () => selectPurchase(index));
+      button.addEventListener('keydown', event => {
+        let next;
+        if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = purchases.length - 1;
+        else if (event.key === 'ArrowRight' || event.key === 'ArrowDown') next = Math.min(index + 1, purchases.length - 1);
+        else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') next = Math.max(index - 1, 0);
+        else return;
+        event.preventDefault();
+        selectPurchase(next);
+        purchases[next].focus({ preventScroll: true });
       });
     });
+    plot.addEventListener('click', event => {
+      const rect = plot.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width * 100;
+      const index = points.reduce((nearest, point, i) =>
+        Math.abs(parseFloat(point.style.left) - x) < Math.abs(parseFloat(points[nearest].style.left) - x) ? i : nearest, 0);
+      selectPurchase(index);
+    });
+    demo.querySelector('.fuel-chart-hint').hidden = false;
     demo.querySelectorAll('[data-static-price]').forEach(item => { item.hidden = true; });
   }
 

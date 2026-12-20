@@ -163,29 +163,63 @@
           </figure>
         </div>
         <div class="demo-panel" id="demo-prices">
-          <div class="step-copy">
-            <h3>А за год?</h3>
-            <p>Возьмём другую привычную трату — бензин. АИ-95 в «Роснефти»: 63,70 ₽ за литр в мае 2025-го и 71,20 ₽ в мае 2026-го.</p>
-            <p>В первом чеке — 19,11 л, во втором — 15,13 л. Сравниваем цену литра, чтобы разный объём заправки не искажал результат.</p>
-            <p><strong>Около +11,8% — к цене литра АИ-95.</strong> Личная инфляция учитывает ваши повторные покупки.</p>
+          <div class="fuel-intro">
+            <h3>Как менялась<br>цена бензина</h3>
+            <p>Семь заправок за год. Один и тот же АИ-95 в «Роснефти»: с 63,70 до 71,20 ₽ за литр. <strong>Рост на 11,8%.</strong></p>
           </div>
-          <div class="app-panel">
-            <div class="app-panel-head"><div><p>Бензин АИ-95</p><p class="fine">Роснефть · цена за литр · год к году</p></div></div>
-            <div class="price-head"><span class="price-current">71,20 ₽</span><span class="price-badge">≈ +11,8%</span></div>
-            <svg class="price-chart" viewBox="0 0 340 145" role="img" aria-labelledby="chart-title chart-desc">
-              <title id="chart-title">Цена литра АИ-95: май 2025 и май 2026</title><desc id="chart-desc">22 мая 2025 — 63,70 рубля за литр. 16 мая 2026 — 71,20 рубля за литр. Разница 7,50 рубля, около 11,8 процента.</desc>
-              <path class="chart-grid" d="M40 20H325M40 65H325M40 110H325"/>
-              <text class="chart-label" x="0" y="24">80 ₽</text><text class="chart-label" x="0" y="69">70 ₽</text><text class="chart-label" x="0" y="114">60 ₽</text>
-              <path class="chart-line" d="M60 93.35 305 59.6"/><circle class="chart-point" cx="60" cy="93.35" r="5"/><circle class="chart-point" cx="305" cy="59.6" r="5"/>
-              <circle data-chart-cursor cx="305" cy="59.6" r="10" fill="none" stroke="#f5f5f7" stroke-width="2"/>
-              <text class="chart-label" x="40" y="140">Май 2025</text><text class="chart-label" x="325" y="140" text-anchor="end">Май 2026</text>
-            </svg>
-            <div class="purchase-list" aria-label="Две заправки АИ-95 в мае разных лет">
-              <div class="purchase" data-static-price><small>22 мая 2025</small><strong>63,70 ₽</strong></div><div class="purchase" data-static-price><small>16 мая 2026</small><strong>71,20 ₽</strong></div>
-              <button type="button" class="purchase" aria-pressed="false" data-price="63.70" data-x="60" data-y="93.35" data-description="22 мая 2025: 63,70 ₽ за литр. Заправка 19,11 л — 1 217,31 ₽." hidden><small>22 мая 2025</small><strong>63,70 ₽</strong></button>
-              <button type="button" class="purchase" aria-pressed="true" data-price="71.20" data-x="305" data-y="59.6" data-description="16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽." hidden><small>16 мая 2026</small><strong>71,20 ₽</strong></button>
+          <div class="app-panel fuel-card">
+            <div class="fuel-heading"><div><h4>Бензин АИ-95</h4><p>Роснефть · цена за литр</p></div><span>Май 2025 — май 2026</span></div>
+            <div class="fuel-chart-card">
+              <div class="fuel-selection">
+                <div><p data-fuel-date>16 мая 2026</p><p class="fuel-selected-price"><span data-fuel-price>71,20</span> ₽<small>за литр</small></p></div>
+                <div class="fuel-change"><span class="price-badge" data-fuel-change>+11,8%</span><small data-fuel-baseline>к 22 мая 2025</small></div>
+              </div>
+              <div class="fuel-chart" role="img" aria-labelledby="fuel-chart-title fuel-chart-desc">
+                <span class="visually-hidden" id="fuel-chart-title">История цены литра АИ-95 по семи покупкам</span>
+                <span class="visually-hidden" id="fuel-chart-desc">С 22 мая 2025 по 16 мая 2026: 63,70; 64,40; 64,50; 65,70; 69,85; 69,35; 71,20 рубля за литр. Даты, объёмы и суммы перечислены ниже.</span>
+                <div class="fuel-grid" aria-hidden="true"><span style="top:9.0909%"><span>72</span></span><span style="top:36.3636%"><span>69</span></span><span style="top:63.6364%"><span>66</span></span><span style="top:90.9091%"><span>63</span></span></div>
+                <div class="fuel-plot" data-fuel-plot aria-hidden="true">
+                  <svg viewBox="0 0 1000 300" preserveAspectRatio="none" focusable="false"><path d="M20.0000 253.6364 L102.8969 234.5455 L140.3343 231.8182 L215.2089 199.0909 L889.0808 85.9091 L923.8440 99.5455 L980.0000 49.0909"/></svg>
+                  <span class="fuel-guide" data-fuel-guide style="left:98%"></span>
+                  <span class="fuel-point" data-chart-point="0" style="left:2.0000%;top:84.5455%" data-selected="false"></span><span class="fuel-point" data-chart-point="1" style="left:10.2897%;top:78.1818%" data-selected="false"></span><span class="fuel-point" data-chart-point="2" style="left:14.0334%;top:77.2727%" data-selected="false"></span><span class="fuel-point" data-chart-point="3" style="left:21.5209%;top:66.3636%" data-selected="false"></span><span class="fuel-point" data-chart-point="4" style="left:88.9081%;top:28.6364%" data-selected="false"></span><span class="fuel-point" data-chart-point="5" style="left:92.3844%;top:33.1818%" data-selected="false"></span><span class="fuel-point" data-chart-point="6" style="left:98.0000%;top:16.3636%" data-selected="true"></span>
+                  <div class="fuel-axis"><span style="left:2.0000%">Май 2025</span><span style="left:20.9861%">Авг</span><span style="left:45.5877%">Ноя</span><span style="left:70.1894%">Фев</span><span style="left:98.0000%">Май 2026</span></div>
+                </div>
+              </div>
+              <p class="fuel-chart-hint js-only" hidden>Выберите точку на графике или покупку ниже</p>
+              <p class="visually-hidden" data-price-annotation aria-live="polite">16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽.</p>
             </div>
-            <p class="price-annotation" data-price-annotation aria-live="polite">16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽.</p>
+            <div class="fuel-purchases-heading"><h4>Покупки</h4><span>7 заправок</span></div>
+            <div class="fuel-columns" aria-hidden="true"><span>Дата</span><span>Объём</span><span>Цена за литр</span><span>За заправку</span></div>
+            <ol class="fuel-purchases" aria-label="Заправки АИ-95 в Роснефти с мая 2025 по май 2026">
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2025-05-22">22 мая 2025</time><span class="fuel-volume">19,11 л</span><strong class="fuel-unit-price">63,70 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 217,31 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="63.70" data-purchase="0" data-date="22 мая 2025" data-change="Первая покупка" data-description="22 мая 2025: 63,70 ₽ за литр. Заправка 19,11 л — 1 217,31 ₽." aria-pressed="false" aria-label="22 мая 2025: 63,70 ₽ за литр. Заправка 19,11 л — 1 217,31 ₽." hidden><time datetime="2025-05-22">22 мая 2025</time><span class="fuel-volume">19,11 л</span><strong class="fuel-unit-price">63,70 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 217,31 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2025-06-22">22 июня 2025</time><span class="fuel-volume">13,53 л</span><strong class="fuel-unit-price">64,40 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>871,33 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="64.40" data-purchase="1" data-date="22 июня 2025" data-change="+1,1%" data-description="22 июня 2025: 64,40 ₽ за литр. Заправка 13,53 л — 871,33 ₽." aria-pressed="false" aria-label="22 июня 2025: 64,40 ₽ за литр. Заправка 13,53 л — 871,33 ₽." hidden><time datetime="2025-06-22">22 июня 2025</time><span class="fuel-volume">13,53 л</span><strong class="fuel-unit-price">64,40 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>871,33 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2025-07-06">6 июля 2025</time><span class="fuel-volume">15,77 л</span><strong class="fuel-unit-price">64,50 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 017,17 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="64.50" data-purchase="2" data-date="6 июля 2025" data-change="+1,3%" data-description="6 июля 2025: 64,50 ₽ за литр. Заправка 15,77 л — 1 017,17 ₽." aria-pressed="false" aria-label="6 июля 2025: 64,50 ₽ за литр. Заправка 15,77 л — 1 017,17 ₽." hidden><time datetime="2025-07-06">6 июля 2025</time><span class="fuel-volume">15,77 л</span><strong class="fuel-unit-price">64,50 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 017,17 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2025-08-03">3 августа 2025</time><span class="fuel-volume">13,74 л</span><strong class="fuel-unit-price">65,70 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>902,72 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="65.70" data-purchase="3" data-date="3 августа 2025" data-change="+3,1%" data-description="3 августа 2025: 65,70 ₽ за литр. Заправка 13,74 л — 902,72 ₽." aria-pressed="false" aria-label="3 августа 2025: 65,70 ₽ за литр. Заправка 13,74 л — 902,72 ₽." hidden><time datetime="2025-08-03">3 августа 2025</time><span class="fuel-volume">13,74 л</span><strong class="fuel-unit-price">65,70 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>902,72 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2026-04-12">12 апреля 2026</time><span class="fuel-volume">15,13 л</span><strong class="fuel-unit-price">69,85 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 056,83 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="69.85" data-purchase="4" data-date="12 апреля 2026" data-change="+9,7%" data-description="12 апреля 2026: 69,85 ₽ за литр. Заправка 15,13 л — 1 056,83 ₽." aria-pressed="false" aria-label="12 апреля 2026: 69,85 ₽ за литр. Заправка 15,13 л — 1 056,83 ₽." hidden><time datetime="2026-04-12">12 апреля 2026</time><span class="fuel-volume">15,13 л</span><strong class="fuel-unit-price">69,85 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 056,83 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2026-04-25">25 апреля 2026</time><span class="fuel-volume">17,42 л</span><strong class="fuel-unit-price">69,35 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 208,08 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="69.35" data-purchase="5" data-date="25 апреля 2026" data-change="+8,9%" data-description="25 апреля 2026: 69,35 ₽ за литр. Заправка 17,42 л — 1 208,08 ₽." aria-pressed="false" aria-label="25 апреля 2026: 69,35 ₽ за литр. Заправка 17,42 л — 1 208,08 ₽." hidden><time datetime="2026-04-25">25 апреля 2026</time><span class="fuel-volume">17,42 л</span><strong class="fuel-unit-price">69,35 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 208,08 ₽</span></button>
+                </li>
+                <li>
+                  <div class="fuel-row" data-static-price><time datetime="2026-05-16">16 мая 2026</time><span class="fuel-volume">15,13 л</span><strong class="fuel-unit-price">71,20 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 077,26 ₽</span></div>
+                  <button type="button" class="fuel-row" data-price="71.20" data-purchase="6" data-date="16 мая 2026" data-change="+11,8%" data-description="16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽." aria-pressed="true" aria-label="16 мая 2026: 71,20 ₽ за литр. Заправка 15,13 л — 1 077,26 ₽." hidden><time datetime="2026-05-16">16 мая 2026</time><span class="fuel-volume">15,13 л</span><strong class="fuel-unit-price">71,20 <span>₽/л</span></strong><span class="fuel-total"><span>Всего </span>1 077,26 ₽</span></button>
+                </li>
+            </ol>
           </div>
         </div>
       </div>
