@@ -111,6 +111,11 @@ h3{font-size:27px;font-weight:600;line-height:1.25;letter-spacing:-.045em}
 .item-list strong{font-weight:600;white-space:nowrap}
 .review-note{display:flex;align-items:center;gap:9px;color:var(--blue);font-size:14px;margin-top:20px}
 .review-note .icon{width:18px;height:18px}
+.native-receipt{width:min(100%,400px);min-width:0;justify-self:center;align-self:center}
+.native-receipt>a{display:block;border-radius:20px}
+.native-receipt-crop{display:block;position:relative;overflow:hidden;aspect-ratio:1320/2364;border-radius:20px;background:#141416;box-shadow:0 12px 24px #12121212}
+.native-receipt-crop img{position:absolute;bottom:0;left:0;width:100%;max-width:none;height:auto}
+.native-receipt figcaption{margin-top:14px;text-align:center;color:var(--quiet);font-size:12px;line-height:1.5}
 .price-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
 .price-current{font-size:35px;font-weight:600;letter-spacing:-.05em;line-height:1.1;white-space:nowrap}
 .price-badge{display:inline-flex;padding:5px 10px;border-radius:8px;color:var(--orange);background:#342312;font-weight:600;font-size:16px;white-space:nowrap}
